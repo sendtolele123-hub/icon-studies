@@ -1,0 +1,36 @@
+# 简约翻译　对行
+
+原文、译文从同一位置展开，共用一条对齐线。
+
+![简约翻译　对行](preview.png)
+
+[Request](https://github.com/fishjar/kiss-translator/issues/352) · [MIT](LICENSE)
+
+- [assets/kiss-color-128.png](assets/kiss-color-128.png)
+- [assets/kiss-color-16.png](assets/kiss-color-16.png)
+- [assets/kiss-color-192.png](assets/kiss-color-192.png)
+- [assets/kiss-color-300.png](assets/kiss-color-300.png)
+- [assets/kiss-color-32.png](assets/kiss-color-32.png)
+- [assets/kiss-color-48.png](assets/kiss-color-48.png)
+- [assets/kiss-color.svg](assets/kiss-color.svg)
+- [assets/kiss-grayscale-128.png](assets/kiss-grayscale-128.png)
+- [assets/kiss-grayscale-16.png](assets/kiss-grayscale-16.png)
+- [assets/kiss-grayscale-192.png](assets/kiss-grayscale-192.png)
+- [assets/kiss-grayscale-300.png](assets/kiss-grayscale-300.png)
+- [assets/kiss-grayscale-32.png](assets/kiss-grayscale-32.png)
+- [assets/kiss-grayscale-48.png](assets/kiss-grayscale-48.png)
+- [assets/kiss-grayscale.svg](assets/kiss-grayscale.svg)
+- [assets/kiss-inverse-128.png](assets/kiss-inverse-128.png)
+- [assets/kiss-inverse-16.png](assets/kiss-inverse-16.png)
+- [assets/kiss-inverse-192.png](assets/kiss-inverse-192.png)
+- [assets/kiss-inverse-300.png](assets/kiss-inverse-300.png)
+- [assets/kiss-inverse-32.png](assets/kiss-inverse-32.png)
+- [assets/kiss-inverse-48.png](assets/kiss-inverse-48.png)
+- [assets/kiss-inverse.svg](assets/kiss-inverse.svg)
+- [assets/kiss-mono-128.png](assets/kiss-mono-128.png)
+- [assets/kiss-mono-16.png](assets/kiss-mono-16.png)
+- [assets/kiss-mono-192.png](assets/kiss-mono-192.png)
+- [assets/kiss-mono-300.png](assets/kiss-mono-300.png)
+- [assets/kiss-mono-32.png](assets/kiss-mono-32.png)
+- [assets/kiss-mono-48.png](assets/kiss-mono-48.png)
+- [assets/kiss-mono.svg](assets/kiss-mono.svg)
