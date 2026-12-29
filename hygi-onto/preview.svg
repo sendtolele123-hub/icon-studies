@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610">
+<rect x="0" y="0" width="960" height="610" rx="0" fill="#FCFAF4"/>
+<rect x="0" y="252" width="960" height="188" rx="0" fill="#102635"/>
+<rect x="0" y="440" width="960" height="170" rx="0" fill="#E5EFEC"/>
+<text x="45" y="49" fill="#152d35" font-family="DejaVu Sans" font-size="24">A   /   Daily cycle</text>
+<g transform="translate(45 84.0) scale(1.28)"><g transform="rotate(0 50 50)"><path fill="#D56825" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(120 50 50)"><path fill="#087669" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(240 50 50)"><path fill="#344CB1" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g></g>
+<text x="45" y="231" fill="#183949" font-family="DejaVu Sans" font-size="14">128 px</text>
+<g transform="translate(246 132.0) scale(0.32)"><g transform="rotate(0 50 50)"><path fill="#D56825" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(120 50 50)"><path fill="#087669" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(240 50 50)"><path fill="#344CB1" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g></g>
+<text x="246" y="231" fill="#183949" font-family="DejaVu Sans" font-size="14">32 px</text>
+<g transform="translate(364 140.0) scale(0.16)"><g transform="rotate(0 50 50)"><path fill="#D56825" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(120 50 50)"><path fill="#087669" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(240 50 50)"><path fill="#344CB1" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g></g>
+<text x="364" y="231" fill="#183949" font-family="DejaVu Sans" font-size="14">16 px</text>
+<g transform="translate(45 275.0) scale(1.28)"><g transform="rotate(0 50 50)"><path fill="#FFB579" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(120 50 50)"><path fill="#61DEBA" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(240 50 50)"><path fill="#A6B7FF" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g></g>
+<text x="45" y="422" fill="#F8FEFF" font-family="DejaVu Sans" font-size="14">128 px</text>
+<g transform="translate(246 323.0) scale(0.32)"><g transform="rotate(0 50 50)"><path fill="#FFB579" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(120 50 50)"><path fill="#61DEBA" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(240 50 50)"><path fill="#A6B7FF" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g></g>
+<text x="246" y="422" fill="#F8FEFF" font-family="DejaVu Sans" font-size="14">32 px</text>
+<g transform="translate(364 331.0) scale(0.16)"><g transform="rotate(0 50 50)"><path fill="#FFB579" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(120 50 50)"><path fill="#61DEBA" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(240 50 50)"><path fill="#A6B7FF" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g></g>
+<text x="364" y="422" fill="#F8FEFF" font-family="DejaVu Sans" font-size="14">16 px</text>
+<g transform="translate(45 450.0) scale(1.28)"><g transform="rotate(0 50 50)"><path fill="#163C43" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(120 50 50)"><path fill="#163C43" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(240 50 50)"><path fill="#163C43" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g></g>
+<text x="45" y="597" fill="#163C43" font-family="DejaVu Sans" font-size="14">128 px</text>
+<g transform="translate(246 498.0) scale(0.32)"><g transform="rotate(0 50 50)"><path fill="#163C43" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(120 50 50)"><path fill="#163C43" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(240 50 50)"><path fill="#163C43" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g></g>
+<text x="246" y="597" fill="#163C43" font-family="DejaVu Sans" font-size="14">32 px</text>
+<g transform="translate(364 506.0) scale(0.16)"><g transform="rotate(0 50 50)"><path fill="#163C43" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(120 50 50)"><path fill="#163C43" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g><g transform="rotate(240 50 50)"><path fill="#163C43" fill-rule="evenodd" d="M47 45C30 45 19 34 18 19C32 6 53 2 72 13C57 15 48 27 47 45Z"/>
+</g></g>
+<text x="364" y="597" fill="#163C43" font-family="DejaVu Sans" font-size="14">16 px</text>
+<text x="525" y="49" fill="#152d35" font-family="DejaVu Sans" font-size="24">B   /   Sunrise bowl</text>
+<g transform="translate(525 84.0) scale(1.28)"><path fill="#D56825" fill-rule="evenodd" d="M29 40A21 21 0 0 1 71 40Z"/>
+<path fill="#087669" fill-rule="evenodd" d="M7 47H93Q92 57 87 65H13Q8 57 7 47Z"/>
+<path fill="#344CB1" fill-rule="evenodd" d="M18 72H82Q50 105 18 72Z"/>
+</g>
+<text x="525" y="231" fill="#183949" font-family="DejaVu Sans" font-size="14">128 px</text>
+<g transform="translate(726 132.0) scale(0.32)"><path fill="#D56825" fill-rule="evenodd" d="M29 40A21 21 0 0 1 71 40Z"/>
+<path fill="#087669" fill-rule="evenodd" d="M7 47H93Q92 57 87 65H13Q8 57 7 47Z"/>
+<path fill="#344CB1" fill-rule="evenodd" d="M18 72H82Q50 105 18 72Z"/>
+</g>
+<text x="726" y="231" fill="#183949" font-family="DejaVu Sans" font-size="14">32 px</text>
+<g transform="translate(844 140.0) scale(0.16)"><path fill="#D56825" fill-rule="evenodd" d="M29 40A21 21 0 0 1 71 40Z"/>
+<path fill="#087669" fill-rule="evenodd" d="M7 47H93Q92 57 87 65H13Q8 57 7 47Z"/>
+<path fill="#344CB1" fill-rule="evenodd" d="M18 72H82Q50 105 18 72Z"/>
+</g>
+<text x="844" y="231" fill="#183949" font-family="DejaVu Sans" font-size="14">16 px</text>
+<g transform="translate(525 275.0) scale(1.28)"><path fill="#FFB579" fill-rule="evenodd" d="M29 40A21 21 0 0 1 71 40Z"/>
+<path fill="#61DEBA" fill-rule="evenodd" d="M7 47H93Q92 57 87 65H13Q8 57 7 47Z"/>
+<path fill="#A6B7FF" fill-rule="evenodd" d="M18 72H82Q50 105 18 72Z"/>
+</g>
+<text x="525" y="422" fill="#F8FEFF" font-family="DejaVu Sans" font-size="14">128 px</text>
+<g transform="translate(726 323.0) scale(0.32)"><path fill="#FFB579" fill-rule="evenodd" d="M29 40A21 21 0 0 1 71 40Z"/>
+<path fill="#61DEBA" fill-rule="evenodd" d="M7 47H93Q92 57 87 65H13Q8 57 7 47Z"/>
+<path fill="#A6B7FF" fill-rule="evenodd" d="M18 72H82Q50 105 18 72Z"/>
+</g>
+<text x="726" y="422" fill="#F8FEFF" font-family="DejaVu Sans" font-size="14">32 px</text>
+<g transform="translate(844 331.0) scale(0.16)"><path fill="#FFB579" fill-rule="evenodd" d="M29 40A21 21 0 0 1 71 40Z"/>
+<path fill="#61DEBA" fill-rule="evenodd" d="M7 47H93Q92 57 87 65H13Q8 57 7 47Z"/>
+<path fill="#A6B7FF" fill-rule="evenodd" d="M18 72H82Q50 105 18 72Z"/>
+</g>
+<text x="844" y="422" fill="#F8FEFF" font-family="DejaVu Sans" font-size="14">16 px</text>
+<g transform="translate(525 450.0) scale(1.28)"><path fill="#163C43" fill-rule="evenodd" d="M29 40A21 21 0 0 1 71 40Z"/>
+<path fill="#163C43" fill-rule="evenodd" d="M7 47H93Q92 57 87 65H13Q8 57 7 47Z"/>
+<path fill="#163C43" fill-rule="evenodd" d="M18 72H82Q50 105 18 72Z"/>
+</g>
+<text x="525" y="597" fill="#163C43" font-family="DejaVu Sans" font-size="14">128 px</text>
+<g transform="translate(726 498.0) scale(0.32)"><path fill="#163C43" fill-rule="evenodd" d="M29 40A21 21 0 0 1 71 40Z"/>
+<path fill="#163C43" fill-rule="evenodd" d="M7 47H93Q92 57 87 65H13Q8 57 7 47Z"/>
+<path fill="#163C43" fill-rule="evenodd" d="M18 72H82Q50 105 18 72Z"/>
+</g>
+<text x="726" y="597" fill="#163C43" font-family="DejaVu Sans" font-size="14">32 px</text>
+<g transform="translate(844 506.0) scale(0.16)"><path fill="#163C43" fill-rule="evenodd" d="M29 40A21 21 0 0 1 71 40Z"/>
+<path fill="#163C43" fill-rule="evenodd" d="M7 47H93Q92 57 87 65H13Q8 57 7 47Z"/>
+<path fill="#163C43" fill-rule="evenodd" d="M18 72H82Q50 105 18 72Z"/>
+</g>
+<text x="844" y="597" fill="#163C43" font-family="DejaVu Sans" font-size="14">16 px</text>
+
+</svg>
