@@ -50,6 +50,7 @@ Each folder contains a preview, source files and its own terms. Project names id
 | [墨记　伏笔](moji/) | [PNG](moji/preview.png) | [MIT](moji/LICENSE) |
 | [太极　问答之间](taiji/) | [PNG](taiji/preview.png) | [MIT](taiji/LICENSE) |
 | [Easydict　菜单栏图标](easydict/) | [PNG](easydict/preview.png) | [MIT](easydict/LICENSE) |
+| [Iconary　上下文窗口](context-window/) | [PNG](context-window/preview.png) | [MIT](context-window/LICENSE) |
 
 ## 合作与反馈
 
